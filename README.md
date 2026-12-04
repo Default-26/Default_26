@@ -1,116 +1,65 @@
-<div align="center">
+<h1 align="center">Hey <img src="https://raw.githubusercontent.com/SP-XD/SP-XD/refs/heads/main/images/Developer.gif" height="30px" width="30px"> I'm Default_26</h1>
 
-<img src="assets/profile-banner.svg" alt="Default — AI-powered developer & creator" width="100%" />
 
-### Hey, I'm Default 👋 | سلام، من Default هستم 👋
+<img src="https://i.pinimg.com/originals/42/b4/22/42b4229a9ec3145edaa895b2415dd720.gif" alt="Banner" width="100%" />
 
-**AI-powered developer · AI-assisted builder · lifelong learner**  
-**توسعه‌دهنده با کمک هوش مصنوعی · سازنده پروژه‌های AI · همیشه در حال یادگیری**
+## 📌 About Me
+- 💡 <em>✏️ A sentence about you and what you do.</em>
 
-I turn ideas into real projects by combining AI tools with coding, creativity, and a hands-on mindset. AI helps me explore, prototype, and build — while I stay involved in the decisions, testing, and final result.
 
-با ترکیب ابزارهای هوش مصنوعی، برنامه‌نویسی و خلاقیت، ایده‌ها را به پروژه‌های واقعی تبدیل می‌کنم. از AI برای ایده‌پردازی، نمونه‌سازی و توسعه کمک می‌گیرم و خودم در تصمیم‌گیری، تست و نتیجه نهایی نقش دارم.
-
-[![Instagram](https://img.shields.io/badge/Instagram-Connect-%23E4405F?style=flat-square&logo=instagram&logoColor=white)](https://instagram.com/tech_team.tv)
-[![X](https://img.shields.io/badge/X-Follow-black?style=flat-square&logo=x&logoColor=white)](https://x.com/default___26)
-[![Profile views](https://komarev.com/ghpvc/?username=Default-26&style=flat-square&color=7c3aed&label=PROFILE+VIEWS)](https://github.com/Default-26)
-
-</div>
-
----
-
-<details open>
-<summary><strong>🇬🇧 English</strong></summary>
-
-## ✨ About me
-
-- 🤖 I use AI as a creative and development partner to explore ideas and build projects.
-- 🧠 I’m interested in AI-assisted development, automation, and practical software projects.
-- 🛠️ I work with AI tools to brainstorm, prototype, write and improve code, and solve problems — then review and test what I build.
-- 🌱 I’m always learning and expanding my skills through hands-on projects.
-- 🚗 I’m currently showcasing **[Auto Racer](https://github.com/Default-26/car_game)**, a car game project.
-
-## 🧩 How I build with AI
-
-**Idea → Research & planning → AI-assisted prototype → Human review → Testing → Improvement**
-
-AI is part of my workflow, not a substitute for learning or checking the work. I aim to understand, verify, and improve the final result.
-
-## 🛠️ Technologies & tools
-
-<p>
-  <img src="https://img.shields.io/badge/AI--Assisted%20Development-7C3AED?style=for-the-badge&logo=openai&logoColor=white" alt="AI-assisted development" />
-  <img src="https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white" alt="PHP" />
-  <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" alt="Java" />
-  <img src="https://img.shields.io/badge/Python-3670A0?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
-  <img src="https://img.shields.io/badge/jQuery-0769AD?style=for-the-badge&logo=jquery&logoColor=white" alt="jQuery" />
-  <img src="https://img.shields.io/badge/Laravel-FF2D20?style=for-the-badge&logo=laravel&logoColor=white" alt="Laravel" />
-  <img src="https://img.shields.io/badge/Apache-D42029?style=for-the-badge&logo=apache&logoColor=white" alt="Apache" />
-  <img src="https://img.shields.io/badge/Nginx-009639?style=for-the-badge&logo=nginx&logoColor=white" alt="Nginx" />
-  <img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" alt="MySQL" />
-  <img src="https://img.shields.io/badge/Photoshop-31A8FF?style=for-the-badge&logo=adobephotoshop&logoColor=white" alt="Adobe Photoshop" />
+## 📊 GitHub Stats & Trophies
+<p align="center">
+  <img src="https://www.gitskins.com/api/section/stats?username=default-26&theme=github-dark&mode=dark" alt="default-26's GitHub Stats" width="49%" />
+  <img src="https://streak-stats.demolab.com/?user=default-26&theme=nightowl&hide_border=true&cache_seconds=86400" alt="default-26's GitHub Streak" width="49%" />
 </p>
 
-## 🚀 Featured project
+<p align="center">
+  <img src="https://www.gitskins.com/api/section/stack?username=default-26&theme=github-dark&mode=dark" alt="Top Languages" />
+</p>
+<p align="center">
+  <img src="https://www.gitskins.com/api/section/stats?username=default-26&theme=github-dark&mode=dark" alt="Default_26's GitHub Trophies" />
+</p>
+<p align="center">
+  <img height="280em" src="https://www.gitskins.com/api/section/heatmap?username=default-26&theme=github-dark&mode=dark" alt="default-26's Activity Graph" />
+</p>
 
-### [🏎️ Auto Racer](https://github.com/Default-26/car_game)
 
-A car game project built through experimentation and AI-assisted development. Visit the repository for the project files and updates.
 
-## 📊 GitHub at a glance
 
-<div align="center">
+## 🛠️ Languages & Tools
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=Default-26&show_icons=true&hide_border=true&theme=tokyonight&rank_icon=github" alt="Default's GitHub statistics" />
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Default-26&layout=compact&hide_border=true&theme=tokyonight" alt="Most used languages" />
+> ## Programming Languages
+<p align="center"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="JavaScript" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/typescript/typescript-original.svg" alt="TypeScript" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="Python" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="Java" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" alt="C++" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/php/php-original.svg" alt="PHP" width="48" height="48" style="margin: 4px;" /></p>
 
-</div>
+> ## Frontend
+<p align="center"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original.svg" alt="React" width="48" height="48" style="margin: 4px;" /> <img src="https://cdn.worldvectorlogo.com/logos/nextjs-2.svg" alt="Next.js" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original.svg" alt="HTML5" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original.svg" alt="CSS3" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/tailwindcss/tailwindcss-icon.svg" alt="Tailwind CSS" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/bootstrap/bootstrap-plain.svg" alt="Bootstrap" width="48" height="48" style="margin: 4px;" /></p>
 
-</details>
+> ## Backend
+<p align="center"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original.svg" alt="Node.js" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/express/express-original.svg" alt="Express.js" width="48" height="48" style="margin: 4px;" /></p>
 
-<details>
-<summary><strong>🇮🇷 فارسی</strong></summary>
+> ## Database
+<p align="center"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original.svg" alt="MySQL" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original.svg" alt="PostgreSQL" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original.svg" alt="MongoDB" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/redis/redis-original.svg" alt="Redis" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/sqlite/sqlite-icon.svg" alt="SQLite" width="48" height="48" style="margin: 4px;" /></p>
 
-## ✨ درباره من
+> ## DevOps & Cloud
+<p align="center"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original.svg" alt="Docker" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/kubernetes/kubernetes-icon.svg" alt="Kubernetes" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/amazon_aws/amazon_aws-icon.svg" alt="AWS" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/google_cloud/google_cloud-icon.svg" alt="Google Cloud" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/microsoft_azure/microsoft_azure-icon.svg" alt="Azure" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/jenkins/jenkins-icon.svg" alt="Jenkins" width="48" height="48" style="margin: 4px;" /></p>
 
-- 🤖 از هوش مصنوعی به‌عنوان یک همراه خلاق و فنی برای بررسی ایده‌ها و ساخت پروژه استفاده می‌کنم.
-- 🧠 به توسعه با کمک AI، خودکارسازی و ساخت نرم‌افزارهای کاربردی علاقه‌مندم.
-- 🛠️ از ابزارهای هوش مصنوعی برای ایده‌پردازی، نمونه‌سازی، نوشتن و بهترکردن کد و حل مسئله کمک می‌گیرم؛ بعد خروجی را بررسی و تست می‌کنم.
-- 🌱 با انجام پروژه‌های عملی همیشه در حال یادگیری و گسترش مهارت‌هایم هستم.
-- 🚗 این روزها روی معرفی **[Auto Racer](https://github.com/Default-26/car_game)**، یک پروژه بازی ماشین، کار می‌کنم.
+> ## Tools
+<p align="center"><img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="Git" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/visualstudio_code/visualstudio_code-icon.svg" alt="VS Code" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/figma/figma-icon.svg" alt="Figma" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/getpostman/getpostman-icon.svg" alt="Postman" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/webpack/webpack-original.svg" alt="Webpack" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/vitejsdev/vitejsdev-icon.svg" alt="Vite" width="48" height="48" style="margin: 4px;" /></p>
 
-## 🧩 روش کار من با هوش مصنوعی
 
-**ایده → تحقیق و برنامه‌ریزی → نمونه‌سازی با کمک AI → بررسی انسانی → تست → بهبود**
+## 🔗 Connect with Me
+<p align="center"><a href="https://www.linkedin.com/in/your-handle" target="_blank"><img src="https://raw.githubusercontent.com/gauravghongde/social-icons/9d939e1c5b7ea4a24ac39c3e4631970c0aa1b920/SVG/Color/LinkedIN.svg" alt="LinkedIN" width="40" height="40" style="margin: 0 8px;"/></a> <a href="mailto:you@example.com" target="_blank"><img src="https://raw.githubusercontent.com/gauravghongde/social-icons/9d939e1c5b7ea4a24ac39c3e4631970c0aa1b920/SVG/Color/Gmail.svg" alt="Gmail" width="40" height="40" style="margin: 0 8px;"/></a></p>
 
-هوش مصنوعی بخشی از روند کار من است، نه جایگزین یادگیری و بررسی. تلاش می‌کنم نتیجه نهایی را بفهمم، صحت‌سنجی کنم و بهترش کنم.
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://www.gitskins.com/api/section/heatmap?username=default-26&theme=github-dark&mode=dark" />
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/heatmap?username=default-26&theme=github-dark&mode=dark" />
+  <img alt="github-snake" src="https://www.gitskins.com/api/section/heatmap?username=default-26&theme=github-dark&mode=dark" />
+</picture>
 
-## 🛠️ فناوری‌ها و ابزارها
 
-در حال حاضر با ابزارهای AI و فناوری‌هایی مثل **PHP، Java، Python، jQuery، Laravel، Apache، Nginx، MySQL و Photoshop** کار می‌کنم و در مسیر یادگیری و تجربه بیشتر هستم.
-
-## 🚀 پروژه شاخص
-
-### [🏎️ Auto Racer](https://github.com/Default-26/car_game)
-
-یک پروژه بازی ماشین که در مسیر تجربه و توسعه با کمک ابزارهای هوش مصنوعی ساخته شده است. برای دیدن فایل‌ها و آخرین به‌روزرسانی‌ها به مخزن پروژه سر بزنید.
-
-## 📊 نمای کلی گیت‌هاب
-
-<div align="center">
-
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=Default-26&show_icons=true&hide_border=true&theme=tokyonight&rank_icon=github" alt="آمار گیت‌هاب Default" />
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Default-26&layout=compact&hide_border=true&theme=tokyonight" alt="زبان‌های پرکاربرد" />
-
-</div>
-
-</details>
-
----
 
 <div align="center">
-
-**Thanks for visiting — خوشحالم که به پروفایلم سر زدی!** ✨  
-[Explore my projects · دیدن پروژه‌ها](https://github.com/Default-26?tab=repositories)
-
+  <!---->
 </div>
+
+<p align="center"><sub>Default_26 · <a href="https://www.gitskins.com/readme-generator?template=community-creative-dev-rt3x">creative dev</a> template by <a href="https://www.gitskins.com/creators/himanshu201031">@himanshu201031</a> · generated with <a href="https://www.gitskins.com/readme-generator">GitSkins</a></sub></p>
