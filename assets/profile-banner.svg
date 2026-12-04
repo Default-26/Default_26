@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="320" viewBox="0 0 1200 320" role="img" aria-labelledby="title desc">
+  <title id="title">Default — Developer and creator</title>
+  <desc id="desc">A dark purple and blue gradient banner with abstract glowing shapes and the words Build. Learn. Create.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0b1020"/>
+      <stop offset=".55" stop-color="#17163d"/>
+      <stop offset="1" stop-color="#292064"/>
+    </linearGradient>
+    <linearGradient id="line" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#8b5cf6"/>
+      <stop offset="1" stop-color="#22d3ee"/>
+    </linearGradient>
+    <radialGradient id="glow">
+      <stop offset="0" stop-color="#8b5cf6" stop-opacity=".42"/>
+      <stop offset="1" stop-color="#8b5cf6" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="1200" height="320" rx="28" fill="url(#bg)"/>
+  <circle cx="1010" cy="115" r="250" fill="url(#glow)"/>
+  <circle cx="1080" cy="240" r="145" fill="#22d3ee" opacity=".055"/>
+  <path d="M0 258C210 208 325 321 540 259s315-91 660-21" fill="none" stroke="url(#line)" stroke-opacity=".25" stroke-width="2"/>
+  <path d="M0 280C210 230 325 343 540 281s315-91 660-21" fill="none" stroke="url(#line)" stroke-opacity=".13" stroke-width="2"/>
+  <g fill="#a5b4fc" opacity=".65">
+    <circle cx="866" cy="72" r="3"/><circle cx="924" cy="209" r="2"/><circle cx="1114" cy="78" r="2.5"/>
+    <circle cx="1044" cy="159" r="2"/><circle cx="789" cy="163" r="2"/><circle cx="1155" cy="213" r="3"/>
+  </g>
+  <rect x="72" y="67" width="54" height="4" rx="2" fill="url(#line)"/>
+  <text x="72" y="145" fill="#f8fafc" font-family="Inter, Arial, Helvetica, sans-serif" font-size="58" font-weight="750" letter-spacing="-1">DEFAULT</text>
+  <text x="76" y="190" fill="#c4b5fd" font-family="Inter, Arial, Helvetica, sans-serif" font-size="19" font-weight="600" letter-spacing="4">DEVELOPER · CREATOR · BUILDER</text>
+  <text x="76" y="245" fill="#cbd5e1" font-family="Inter, Arial, Helvetica, sans-serif" font-size="18">Build. Learn. Create.</text>
+  <g transform="translate(1004 108)" fill="none" stroke="url(#line)" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" opacity=".88">
+    <path d="m0 38 32-27 32 27-32 27Z"/>
+    <path d="m32 11 32 27-32 27" opacity=".55"/>
+    <path d="m13 38 19-16 19 16-19 16Z" opacity=".55"/>
+  </g>
+</svg>
