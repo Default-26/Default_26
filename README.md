@@ -1,13 +1,13 @@
 <h1 align="center">Hi, I'm Default_26 👋</h1>
 
 <p align="center">
-  <b>Front-end developer & AI educator</b> — I build interactive web experiences
-  and teach artificial intelligence to kids, teens, and adults.
+  <b>Full-stack developer</b> — I build web and desktop apps and AI agents
+  with Python, Go, and JavaScript.
 </p>
 
 <p align="center">
   <a href="https://zeroscene.ir">🌐 zeroscene.ir</a> ·
-  <a href="https://www.instagram.com/ai_academy_mhd">📸 Instagram @ai_academy_mhd</a> ·
+  <a href="https://zerovoice.ir">🎙️ ZEROvoice</a> ·
   <a href="https://github.com/Default-26">🐙 GitHub</a>
 </p>
 
@@ -15,35 +15,34 @@
 
 ## About me
 
-- 💻 Programmer working mainly with **HTML, CSS, and JavaScript**
-- 🎮 I like building games and interactive 3D experiences with **Three.js / WebGL**
-- 🤖 I teach **AI and programming** at AI Academy — a nine-term, project-based
-  path for all ages, from prompt engineering to machine learning
+- 💻 Full-stack programmer working with **Python, Go, and JavaScript**
+- 🤖 I build **AI agents and automation**, including my own agent harness
+- 🌐 I build real-time web apps — voice, chat, and community tools
+- 🎮 I also like building games and interactive 3D experiences with **Three.js / WebGL**
 - 🏗️ Building things under **zeroscene**
-- 🌱 Currently exploring open-source tools for Persian (RTL) web development
 
 ## Featured projects
 
 | Project | What it is |
 | --- | --- |
+| 🛠️ [**GoPanel**](https://github.com/Default-26/gopanel) | Tiny stdlib-only Go hosting panel for Windows Server — multi-domain Host/SNI routing, per-site panels, zip deploys with rollback, backups, and health checks. [v1.0.0 release](https://github.com/Default-26/gopanel/releases/tag/v1.0.0) |
+| 🎙️ [**ZEROvoice**](https://zerovoice.ir) | Discord-like community app with text channels, real-time WebRTC voice, and Socket.IO messaging. [Source](https://github.com/Default-26/zerovoice.ir) |
 | 🏎️ [**Auto Racer**](https://github.com/Default-26/car_game) | Retro-inspired 3D arcade racing game for Android and desktop — Three.js, Flask, Capacitor. [Play in your browser](https://default-26.github.io/car_game/) |
-| 🧩 [**Persian RTL UI Kit**](https://github.com/Default-26/persian-rtl-ui-kit) | Accessible, dependency-free UI components for Persian right-to-left websites (HTML/CSS/JS) |
-| 🌐 [**zerovoice.ir**](https://github.com/Default-26/zerovoice.ir) | Web project under the zeroscene brand |
 
 ## Tech stack
 
-**Languages & core:** HTML5 · CSS3 · JavaScript · Python
-**3D & games:** Three.js · WebGL · Capacitor (Android)
+**Languages & core:** Python · Go · JavaScript · HTML5 · CSS3
+**Real-time & apps:** WebRTC · Socket.IO · Three.js · WebGL · Capacitor (Android)
 **Tools:** Git · GitHub Actions · VS Code · Figma
 
-## What I'm learning / building next
+## What I'm building next
 
-- More open-source tools for Persian-language developers
+- AI agents that do real work, with human approval where it matters
+- A small language model specialized in generating UI code
 - Better game feel and performance in browser-based 3D games
-- AI-powered learning experiences for my students
 
 ---
 
 <p align="center">
-  <i>Open to collaboration on web games, RTL tooling, and AI education projects.</i>
+  <i>Open to remote freelance work and collaboration on web apps, AI agents, and automation.</i>
 </p>
